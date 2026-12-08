@@ -1,7 +1,7 @@
 {
     "name": "laravel/laravel",
     "type": "project",
-    "description": "The Laravel Framework.",
+    "description": "GlobalSpaceInfotech company website and management system.",
     "keywords": ["framework", "laravel"],
     "license": "MIT",
     "require": {

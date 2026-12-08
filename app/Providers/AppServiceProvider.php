@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Session\FileSessionHandler;
+use Illuminate\Pagination\Paginator;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\ServiceProvider;
 
@@ -39,5 +40,7 @@ class AppServiceProvider extends ServiceProvider
                 $config->get('session.lifetime')
             );
         });
+
+        Paginator::useBootstrapFive();
     }
 }
